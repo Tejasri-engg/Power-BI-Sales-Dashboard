@@ -42,3 +42,6 @@ CSE Student | Aspiring Data Analyst
 
 ## ⭐ Conclusion
 This project helped me gain practical experience in data analysis and visualization using Microsoft Power BI.
+## 📸 Dashboard Preview
+
+![Power BI Dashboard](Dashboard.png)
